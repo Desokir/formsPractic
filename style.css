@@ -1,0 +1,20 @@
+.form1 {
+
+    border: 1px black solid ;
+
+    max-width: fit-content;
+}
+.form-group
+{
+    margin: 3%;
+}
+span {
+    display: none;
+
+}
+.form3
+{
+      border: 1px black solid ;
+    display: flex;
+    max-width: fit-content;
+}

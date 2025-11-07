@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+ <form class="form1">
+        <div class="form-group">
+            <label>FirstName</label>
+            <input type="text" name="FirstName" data-val="true" data-required="FirstName"
+                data-pattern="^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$" data-error-label="FirstNameConfirimErorrLabel">
+            <span class="error" id="FirstNameErorr" >Ошибка</span>
+        </div>
+        <div class="form-group">
+            <label>lastName</label>
+            <input type="text" name="lastName" data-val="true" data-required="lastName" id="lastName"
+                data-error-label="lastNameConfirimErorrLabel">
+            <span class="error" id="lastNameEror">Ошибка</span>
+        </div>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" id="email" data-val="true"
+                data-required="Введите подтверждение пароля" data-confirm="password"
+                data-error-label="passwordConfirmErrorLabel">
+            <span class="error" id="passwordConfirmErrorLabel">Ошибка</span>
+        </div>
+        <div class="form-group">
+            <label>phone</label>
+            <input type="tel" name="tel" id="tel" data-val="true"
+                data-required="tel" data-confirm="tel"
+                data-error-label="telConfirimErorrLabel">
+            <span class="error" id="passwordConfirmErrorLabel">Ошибка</span>
+        </div>
+        <div class="form-group">
+            <label>homeAdress</label>
+            <input type="text" name="homeAdress" id="homeAdress" data-val="true"
+                data-required="homeAdress" data-confirm="homeAdress"
+                data-error-label="homeAdressConfirimErorrLabel">
+            <span class="error" id="homeAdressConfirmErrorLabel">Ошибка</span>
+
+        </div>
+           <div class="form-group">
+            <label>dateOfBirth</label>
+            <input type="date" name="dateOfBirth" id="dateOfBirth" data-val="true"
+                data-required="dateOfBirth" data-confirm="dateOfBirth"
+                data-error-label="dateOfBirthConfirimErorrLabel">
+            <span class="error" id="dateOfBirthConfirmErrorLabel">Ошибка</span>
+            
+        </div>
+        <div class="form3">
+        <div class="form-group2">
+            <label>FirstName</label>
+            <input type="text" name="FirstName2" data-val="true" data-required="FirstName"
+                data-pattern="^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$" data-error-label="FirstNameConfirimErorrLabel">
+            <span class="error" id="FirstNameErorr2">Ошибка</span>
+        </div>
+        <div class="form-group2">
+            <label>lastName</label>
+            <input type="text" name="lastName2" data-val="true" data-required="lastName" id="lastName"
+                data-error-label="lastNameConfirimErorrLabel">
+            <span class="error" id="lastNameEror2">Ошибка</span>
+        </div>
+        <div class="form-group2">
+            <label>Email</label>
+            <input type="email" name="email" id="email" data-val="true"
+                data-required="Введите подтверждение пароля" data-confirm="password"
+                data-error-label="passwordConfirmErrorLabel">
+            <span class="error" id="passwordConfirmErrorLabel2">Ошибка</span>
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Вход">
+        </div>
+       </div>
+    </form>
+    <form class="form2">
+  
+
+
+</form>
+
+
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
